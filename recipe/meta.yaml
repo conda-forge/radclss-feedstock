@@ -22,12 +22,12 @@ requirements:
     - python {{ python_min }}
     - pip
     - setuptools
-    - numpy >= 2.0.0 
+    - numpy >=2.0.0 
   run:
     - python >={{ python_min }}
     - act-atmos
     - arm_pyart
-    - numpy >= 2.0.0
+    - numpy >=2.0.0
     - xarray
     - pandas
     - matplotlib-base

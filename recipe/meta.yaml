@@ -1,4 +1,4 @@
-{% set version = "2026.11.23" %}
+{% set version = "2026.12.11" %}
 {% set python_min = "3.13" %}
 
 package:
@@ -7,12 +7,12 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/r/radclss/radclss-{{ version }}.tar.gz
-  sha256: e2ab5593308a50834beeadbe1f1e4293b44ee9fcea87408899bcf3d688c80118
+  sha256: 66cb64f44a81a586b2514205e6395bf2fc025da2d2d74e00eb47b2c81a8c2257
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   build:
